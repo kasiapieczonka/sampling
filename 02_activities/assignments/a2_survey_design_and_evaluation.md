@@ -44,21 +44,79 @@ The number of your chosen topic: `#`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+The purpose of this survey is to examine the relationship between age and music taste, particularly how people perceive popular music at different stages of life. The survey will collect information about participants' current music preferences, their past preferences, and their attitudes toward contemporary popular music in order to determine how music taste changes over time.
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+Target Population:
+Individuals aged 15 years and older living in Canada.
+
+Sampling Frame:
+A list of eligible participants obtained through university participant pools, community organizations, social media recruitment, and public survey panels.
+
+Sampling Units:
+Individual people selected to participate in the survey.
+
+Observational Units:
+Each survey respondent and their responses regarding music preferences and perceptions of popular music.
+
+Sampling Strategy:
+A stratified sampling approach will be used to ensure representation across different age groups (e.g., 15–24, 25–34, 35–44, 45–54, 55–64, and 65+). Participants will be recruited from multiple sources and sampled within each age group to allow meaningful comparisons between generations.
+
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
+1. What is your age?
+a.	15–24
+b.	25–34
+c.	35–44
+d.	45–54
+e.	55–64
+f.	65+
+
+2. Which music genre do you currently listen to most often?
+a.	Pop
+b.	Rock
+c.	Hip-hop/Rap
+d.	Country
+e.	Electronic/Dance
+f.	Classical
+g.	Jazz
+h.	Other (please specify)
+
+3. How often do you listen to music?
+a.	Multiple times per day
+b.	Daily
+c.	Several times per week
+d.	Once per week
+e.	Less than once per week
+
+4. How would you rate your opinion of current popular music?
+a.	Very positive
+b.	Somewhat positive
+c.	Neutral
+d.	Somewhat negative
+e.	Very negative
+
+5. Compared to when you were a teenager, how different is your current music taste?
+a.	Very different
+b.	Somewhat different
+c.	About the same
+d.	Somewhat similar
+e.	Very similar
+
+6. What genre did you listen to most often during your teenage years?
+a.	Pop
+b.	Rock
+c.	Hip-hop/Rap
+d.	Country
+e.	Electronic/Dance
+f.	Classical
+g.	Jazz
+h.	Other (please specify)
+
 6. write your question here... (optional)
 7. write your question here... (optional)
 8. write your question here... (optional)
@@ -71,7 +129,54 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample Type:
+The 2018 General Social Survey (GSS) on Giving, Volunteering and Participating used a probability sample selected from Statistics Canada's household survey sampling frame. It is a cross-sectional survey designed to represent the Canadian household population. 
+
+2. Sample Size:
+Approximately 24,000 respondents completed the survey. The public-use microdata file documentation reports a final responding sample of roughly 24,000 individuals aged 15 years and older.
+
+3. Target Population:
+Persons aged 15 years and older living in private households in Canada's ten provinces. Residents of the territories (Yukon, Northwest Territories, Nunavut) and full-time residents of institutions were excluded.
+
+4. Sampling Frame:
+Statistics Canada's household survey frame, which is based on residential telephone and address information used for household surveys. The frame was designed to provide coverage of private households in the provinces. 
+
+5. Survey Mode(s):
+Data were collected using a mixed-mode design that included electronic questionnaires (online collection) and telephone interviews. 
+
+6. Timeline:
+Data collection occurred during 2018. The data were released on January 26, 2021. 
+
+7. Response Rate:
+The response rate was 41.9%. 
+
+8. Weights:
+Survey weights were provided for all respondents. These weights adjust for unequal probabilities of selection and non-response, allowing estimates to represent the Canadian population aged 15 and older living in private households. Bootstrap weights were also provided for variance estimation. 
+
+9. Data Processing:
+Statistics Canada performed coding, editing, validation, consistency checks, and creation of derived variables. Responses were reviewed for logical consistency and prepared for analysis through standardized processing procedures. 
+
+10. Cleaning, Imputation, etc.:
+Data underwent error detection, editing, and imputation where necessary. Missing or inconsistent responses were corrected using imputation. 
+
+11. Sources of Error:
+Potential errors include:
+- Sampling error due to surveying a sample rather than the entire population.
+- Non-response error.
+- Coverage error from excluded populations (territories and institutions).
+- Measurement error due to respondent misunderstanding or recall issues.
+- Processing and coding errors.
+
+12. Limitations and Known Biases:
+- Excludes residents of the territories and institutional populations.
+- Subject to self-reporting and recall bias.
+- Possible non-response bias despite weighting adjustments.
+- Cross-sectional design limits causal conclusions.
+
+13. Documentation and Sources:
+Canadian General Social Survey on Giving, Volunteering, and Participating, 2018 (cycle 33)
+Public Use Microdata File Documentation and User Guide, 2023
+
 ```
 
 ## Rubric
